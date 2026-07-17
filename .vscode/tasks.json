@@ -1,0 +1,38 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "compile",
+            "type": "shell",
+            "command": "javac",
+            "args": [
+                "-d", "out",
+                "--module-path", "d:/javafx/javafx-sdk-21.0.5/lib",
+                "--add-modules", "javafx.controls,javafx.fxml",
+                "-cp", "lib/*",
+                "-sourcepath", "src",
+                "src/hotel/Main.java",
+                "src/hotel/entity/*.java",
+                "src/hotel/dao/*.java",
+                "src/hotel/service/*.java",
+                "src/hotel/ui/*.java"
+            ],
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "run",
+            "type": "shell",
+            "command": "java",
+            "args": [
+                "--module-path", "d:/javafx/javafx-sdk-21.0.5/lib",
+                "--add-modules", "javafx.controls,javafx.fxml",
+                "-cp", "out;lib/*",
+                "hotel.Main"
+            ],
+            "group": "test",
+            "dependsOn": ["compile"],
+            "problemMatcher": []
+        }
+    ]
+}

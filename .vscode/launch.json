@@ -1,0 +1,30 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "HotelApp (F5启动)",
+            "request": "launch",
+            "mainClass": "hotel.Main",
+            "preLaunchTask": "compile",
+            "vmArgs": [
+                "--module-path",
+                "d:/javafx/javafx-sdk-21.0.5/lib",
+                "--add-modules",
+                "javafx.controls,javafx.fxml"
+            ],
+            "classPaths": [
+                "out",
+                "lib/mysql-connector-j-8.0.33.jar",
+                "lib/druid-1.2.20.jar",
+                "lib/poi-5.2.5.jar",
+                "lib/poi-ooxml-5.2.5.jar",
+                "lib/commons-compress-1.21.jar",
+                "lib/xmlbeans-5.1.1.jar"
+            ],
+            "modulePaths": [
+                "d:/javafx/javafx-sdk-21.0.5/lib"
+            ]
+        }
+    ]
+}
